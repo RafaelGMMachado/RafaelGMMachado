@@ -4,7 +4,7 @@ Computer Science graduate from **FEI** (São Bernardo do Campo, Brazil). I like 
 
 🇧🇷 Bacharel em Ciência da Computação pela **FEI**. Gosto de criar ferramentas que automatizam o trabalho chato: fluxos com agentes de IA, utilitários para jogos e experimentos com visão computacional.
 
-🗣️ Português (native) · English · Español (básico)
+🗣️ Português (native) · English (fluent) · Español (básico)
 
 ### 🚀 Featured projects
 
