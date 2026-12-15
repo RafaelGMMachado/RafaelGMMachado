@@ -34,5 +34,4 @@ Computer Science graduate from **FEI** (São Bernardo do Campo, Brazil). I like 
 
 ### 📫 Contact
 
-[![Email](https://img.shields.io/badge/rafael.gmm@outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:rafael.gmm@outlook.com)
 ![Discord](https://img.shields.io/badge/@ratatitcha-5865F2?style=flat-square&logo=discord&logoColor=white)
